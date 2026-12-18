@@ -1,0 +1,442 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio of Dustin Dave C. Aguanta, BSIT student and aspiring web developer.">
+  <meta name="theme-color" content="#0b1220">
+  <title>Dustin Dave C. Aguanta | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HEADER / NAVIGATION -->
+  <header class="site-header">
+    <a href="#home" class="logo">DustinAguanta</a>
+
+    <nav id="nav-menu" class="nav" aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#certificates">Certificates</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="header-buttons">
+      <button id="theme-toggle" class="icon-btn" type="button"
+        aria-label="Toggle theme">☀️</button>
+
+      <button id="menu-toggle" class="icon-btn menu-btn" type="button"
+        aria-label="Open menu" aria-expanded="false"
+        aria-controls="nav-menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HOME -->
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">Hello, I'm</p>
+        <h1>Dustin Dave C. Aguanta</h1>
+
+        <p class="tagline">
+          BSIT Student | Aspiring Web Developer
+        </p>
+
+        <p class="hero-text">
+          I am an Information Technology student interested in web development
+          and creating useful, user-friendly technology solutions.
+          I enjoy learning new tools and applying what I learn through
+          school projects.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#projects" class="btn">View My Projects</a>
+          <a href="#contact" class="btn btn-outline">Contact Me</a>
+        </div>
+      </div>
+
+      <img
+        class="hero-photo"
+        src="image/1797593744162_image.jpeg"
+        alt="Portrait of Dustin Dave C. Aguanta"
+        width="440"
+        height="440">
+    </section>
+
+    <!-- ABOUT ME -->
+    <section id="about" class="section reveal">
+      <h2>About Me</h2>
+
+      <div class="about-grid">
+        <div>
+          <p>
+            I am a Bachelor of Science in Information Technology student
+            at Northern Bukidnon State College. I am interested in web
+            designing and developing practical systems.
+
+            Through academic activities and projects, I continue to improve
+            my technical skills, problem-solving ability, and teamwork.
+
+            My goal is to become a skilled IT professional and build
+            technology that can help people and organizations.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Education</h3>
+          <p>
+            <strong>Bachelor of Science in Information Technology</strong>
+          </p>
+          <p>Northern Bukidnon State College</p>
+          <p class="muted">2024 – Present</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- TECHNICAL SKILLS -->
+    <section id="skills" class="section reveal">
+      <h2>Technical Skills</h2>
+
+      <p class="section-intro">
+        Technologies and tools I have used in my academic projects.
+      </p>
+
+      <div class="skills-grid">
+
+        <div class="skill">
+          <div class="skill-top">
+            <span>HTML</span>
+            <span>Learning</span>
+          </div>
+          <div class="bar">
+            <div class="bar-fill" data-level="75"></div>
+          </div>
+        </div>
+
+        <div class="skill">
+          <div class="skill-top">
+            <span>CSS</span>
+            <span>Learning</span>
+          </div>
+          <div class="bar">
+            <div class="bar-fill" data-level="65"></div>
+          </div>
+        </div>
+
+        <div class="skill">
+          <div class="skill-top">
+            <span>JavaScript</span>
+            <span>Learning</span>
+          </div>
+          <div class="bar">
+            <div class="bar-fill" data-level="55"></div>
+          </div>
+        </div>
+
+        <div class="skill">
+          <div class="skill-top">
+            <span>Web Designing</span>
+            <span>Developing</span>
+          </div>
+          <div class="bar">
+            <div class="bar-fill" data-level="70"></div>
+          </div>
+        </div>
+
+        <div class="skill">
+          <div class="skill-top">
+            <span>Git and GitHub</span>
+            <span>Learning</span>
+          </div>
+          <div class="bar">
+            <div class="bar-fill" data-level="50"></div>
+          </div>
+        </div>
+
+        <div class="skill">
+          <div class="skill-top">
+            <span>Database Management</span>
+            <span>Learning</span>
+          </div>
+          <div class="bar">
+            <div class="bar-fill" data-level="50"></div>
+          </div>
+        </div>
+
+      </div>
+
+      <p class="muted">
+        Skill bars are visual estimates. Adjust them to match your actual ability.
+      </p>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section reveal">
+      <h2>Projects</h2>
+
+      <!-- PROJECT 1 -->
+      <article class="card featured">
+        <h3>IoT-Based Greenhouse Monitoring System</h3>
+
+        <p class="tags">
+          <span>ESP32</span>
+          <span>DHT11</span>
+          <span>LED Indicators</span>
+          <span>Web Dashboard</span>
+        </p>
+
+        <p>
+          A school prototype that monitors the greenhouse environment
+          by measuring temperature and humidity. The readings and status
+          are presented on a web dashboard.
+        </p>
+
+        <h4>How it works</h4>
+
+        <ol class="steps">
+          <li>
+            <strong>Sense:</strong>
+            The DHT11 sensor measures temperature and humidity.
+          </li>
+          <li>
+            <strong>Process:</strong>
+            The ESP32 reads the sensor values.
+          </li>
+          <li>
+            <strong>Indicate:</strong>
+            Green, yellow, and red LEDs show the environment status
+            based on the programmed conditions.
+          </li>
+          <li>
+            <strong>Display:</strong>
+            The readings and LED status are shown on a web dashboard.
+          </li>
+        </ol>
+
+        <p class="muted">
+          The ventilation fan is operated manually. This prototype
+          does not send automatic alerts to the owner.
+        </p>
+      </article>
+
+      <!-- PROJECT 2 -->
+      <article class="card featured">
+        <h3>Centralized Youth Information Management System</h3>
+
+        <p class="tags">
+          <span>Capstone Project</span>
+          <span>MSWDO</span>
+          <span>Web System</span>
+          <span>Gemini API</span>
+        </p>
+
+        <p>
+          A capstone project designed to help the Municipal Social Welfare
+          and Development Office (MSWDO) organize youth information and
+          support program-related work through centralized records
+          and data analysis.
+        </p>
+
+        <h4>Key Features</h4>
+
+        <ul class="steps">
+          <li>
+            <strong>Centralized records:</strong>
+            Stores youth information in one system for easier searching,
+            viewing, and updating by authorized staff.
+          </li>
+          <li>
+            <strong>Program-related analysis:</strong>
+            Uses a Gemini API feature to analyze relevant youth records
+            and identify youth whose recorded skills and information
+            relate to a skills or livelihood training program.
+          </li>
+          <li>
+            <strong>Staff access:</strong>
+            Designed for authorized MSWDO personnel to use the system.
+          </li>
+        </ul>
+
+        <p class="muted">
+          This system supports MSWDO facilitation and reporting;
+          it does not make the official selection of provincial
+          program beneficiaries.
+        </p>
+      </article>
+
+      <!-- OTHER PROJECTS -->
+      <div class="projects-grid">
+        <article class="card project">
+          <h3>Web Development Activities</h3>
+
+          <p>
+            Practice websites and class activities created while learning
+            front-end web development. Add the names, screenshots,
+            and details of your completed websites here.
+          </p>
+
+          <p class="tags">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE & ACCOMPLISHMENTS -->
+    <section id="experience" class="section reveal">
+      <h2>Experience &amp; Accomplishments</h2>
+
+      <!-- FRONTEND FORGE ACHIEVEMENT -->
+      <article class="card achievement-card">
+        <div class="achievement-image">
+          <img
+            src="image/Image_4E271829-6D07-471D-B040-BC5930E16B7A.jpeg"
+            alt="FrontEnd Forge first-place recognition">
+        </div>
+
+        <div class="achievement-content">
+          <span class="achievement-label">1st Place Achievement</span>
+          <h3>FrontEnd Forge</h3>
+          <p class="achievement-category">
+            Frontend Development Competition
+          </p>
+          <p>
+            Achieved 1st Place in FrontEnd Forge with my teammates. Through
+            this competition, we applied our frontend development skills
+            in creating a web interface. This experience helped me improve
+            my creativity, problem-solving, and teamwork while gaining more
+            confidence in my web development skills.
+          </p>
+        </div>
+      </article>
+
+      <div class="card">
+        <h3>Academic and Team Projects</h3>
+        <p>
+          Participated in school-based IT projects involving web development,
+          IoT prototyping, system planning, and collaboration with classmates.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Webinar Participation</h3>
+        <p>
+          Attended technology webinars covering information security,
+          cybersecurity threats, and the security of connected devices.
+        </p>
+      </div>
+    </section>
+
+    
+<!-- CERTIFICATES & TRAININGS -->
+<section id="certificates" class="section reveal">
+  <h2>Certificates &amp; Trainings</h2>
+
+  <p class="section-intro">
+    Webinars and training sessions I attended to improve my knowledge
+    and skills in Information Technology.
+  </p>
+
+  <div class="cert-grid">
+
+    <!-- CERTIFICATE 1 -->
+    <article class="card cert-card">
+      <button class="cert-btn" type="button"
+        data-full="image/certificate1.png">
+        <img src="image/Image_9425BA7C-5B83-4DA9-9E7D-BC0BF2DEE146.png"
+          alt="Cybersecurity 101 Certificate">
+      </button>
+
+      <div class="cert-info">
+        <h3>Cybersecurity 101</h3>
+        <p>From Threat Detection and Digital Protection</p>
+        <span class="cert-type">September 7, 2026</span>
+      </div>
+    </article>
+
+    <!-- CERTIFICATE 2 -->
+    <article class="card cert-card">
+      <button class="cert-btn" type="button"
+        data-full="image/certificate2.webp">
+        <img src="image/Image_1FC5D33E-C7E0-4402-A9DA-A31712348DA5.png"
+          alt="Securing the Connected World Certificate">
+      </button>
+
+      <div class="cert-info">
+        <h3>Securing the Connected World</h3>
+        <p>Internet of Things in Information Technology</p>
+        <span class="cert-type">November 10, 2026</span>
+      </div>
+    </article>
+
+    <!-- CERTIFICATE 3 -->
+    <article class="card cert-card">
+      <button class="cert-btn" type="button"
+        data-full="image/certificate3.webp">
+        <img src="image/Image_836A6892-5BEF-4E56-B806-CD9A62438246.jpeg"
+          alt="Campus DEVCON CodeCamps SUI Certificate">
+      </button>
+
+      <div class="cert-info">
+        <h3>Campus DEVCON @ NBSC</h3>
+        <p>CodeCamps: SUI</p>
+        <span class="cert-type">September 25, 2026</span>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+
+    <!-- IMAGE LIGHTBOX -->
+    <div id="lightbox" class="lightbox" hidden>
+      <button id="lightbox-close" class="lightbox-close"
+        type="button" aria-label="Close image">×</button>
+
+      <img id="lightbox-img" src="" alt="Certificate preview">
+    </div>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section reveal">
+      <h2>Contact Me</h2>
+
+      <p>
+        I am open to learning opportunities, collaboration, and connecting
+        with people in the field of Information Technology.
+      </p>
+
+      <div class="contact-links">
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=dustinagustin011@gmail.com"
+   target="_blank"
+   rel="noopener noreferrer">
+   Email Me
+</a>
+        <a href="https://github.com/DustinAguanta"
+           target="_blank
+           rel="noopener noreferrer">GitHub</a>
+
+        <a href="https://www.linkedin.com/in/dustin-dave-aguanta-a64297457"
+           target="_blank"
+           rel="noopener noreferrer">LinkedIn</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <p>
+      &copy; <span id="current-year"></span>
+      Dustin Dave C. Aguanta. All rights reserved.
+    </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
